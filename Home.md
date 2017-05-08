@@ -22,15 +22,15 @@ In order to make the best of the workshop time, presentations will be at a minim
 
 ## What next 
 
-> * Please see the workshop program [here](TBC) 
-> * Register to attend the workshop [here](v)
+> * Please see the workshop program [here](TBC 
+> * Register to attend the workshop [here](v
 > * please contact the Stakeholder Engagement Officer, Jessie Roberts, if you have any questions - jessie.roberts@qut.edu.au. 
 
 ## Before you arrive 
 
 > * Familiarise yourself with the bios of the other workshop participants and add your bio details. 
-> * Familiarise yourself with the research topics, and why they are relevant to BOM. Further information can b found [here](v). 
-> * Add any research ideas or questions to the [Issues](v) page. 
+> * Familiarise yourself with the research topics, and why they are relevant to BOM. Further information can be found [here](v. 
+> * Add any research ideas or questions to the [Issues](https://github.com/ACEMS/ACEM-BOM2017/issues) page. 
 > If you would like to join the slack channel please inform Jessie Roberts - jessie.roberts@qut.edu.au
 
 
