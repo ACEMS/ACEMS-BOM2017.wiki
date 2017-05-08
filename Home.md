@@ -4,6 +4,8 @@ Welcome to wiki for the ACEM + BOM 2017 Collaborative Workshop!
 ## Workshop Aim
 This workshop will be hosted in Melbourne on August 7th, 2017 and aims to explore collaborative research opportunities between researchers from ACEMS and BOM. 
 
+In order to make the best of the workshop time, presentations will be at a minimum and we will aim to spend at least 50% of the day workshopping how these research challenges could be addressed. 
+
 ## Research Themes
 
 
@@ -13,7 +15,6 @@ This workshop will be hosted in Melbourne on August 7th, 2017 and aims to explor
 
 For further details on each of the themes, please select the link above. 
 
-In order to make the best of the workshop time, presentations will be at a minimum and we will aim to spend at least 50% of the day workshoping how these research challenges could be addressed. 
 
 ## Who should attend
 
