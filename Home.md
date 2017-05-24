@@ -10,10 +10,9 @@ In order to make the best of the workshop time, presentations will be at a minim
 
 
 1. Extreme Value Analysis 
-2. Geospatial Statistics
-3. Data Homogenisation
+2. Data Homogenisation
 
-For further details on each of the themes, please select the link above. 
+Please check back here closer to the workshop date for further information on the research themes. 
 
 
 ## Who Should Attend
@@ -23,14 +22,14 @@ For further details on each of the themes, please select the link above.
 
 ## What Next 
 
-> * Please see the workshop program [here](TBC 
-> * Register to attend the workshop [here](v
+> * Please see the workshop program [here](TBC)
+> * Register to attend the workshop [here](link coming)
 > * please contact the Stakeholder Engagement Officer, Jessie Roberts, if you have any questions - jessie.roberts@qut.edu.au. 
 
 ## Before You Arrive 
 
 > * Familiarise yourself with the bios of the other workshop participants and add your bio details. 
-> * Familiarise yourself with the research topics, and why they are relevant to BOM. Further information can be found [here](v. 
+> * Familiarise yourself with the research topics, and why they are relevant to BOM. Further information can be found [here](tbc) 
 > * Add any research ideas or questions to the [Issues](https://github.com/ACEMS/ACEM-BOM2017/issues) page. 
 > If you would like to join the slack channel please inform Jessie Roberts - jessie.roberts@qut.edu.au
 
