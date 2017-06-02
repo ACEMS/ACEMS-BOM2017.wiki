@@ -1,10 +1,4 @@
-## Extreme Value Analysis
-
-
-
-
-## Geospatial Statistics 
-
+## Extreme Value Analysis   
 
 
 
