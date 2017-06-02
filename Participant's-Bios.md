@@ -20,8 +20,8 @@ and is responsible for the coordination of the workshop in collaboration with Si
 
 ## Peter Taylor 
 **ACEMS**   
-**Research Interests:** Complex Networks, Markov decision process, Matrix-analytic methods, Mechanism Design, Modelling of biological and environmental systems, Modelling of epidemics, Modelling of telecommunications systems, Optimisation and control, Parameter estimation, Queueing theory, Stochastic modelling.
-[Bio](https://acems.org.au/our-people/peter-taylor)**
+**Research Interests:** Complex Networks, Markov decision process, Matrix-analytic methods, Mechanism Design, Modelling of biological and environmental systems, Modelling of epidemics, Modelling of telecommunications systems, Optimisation and control, Parameter estimation, Queueing theory, Stochastic modelling.   
+[Bio](https://acems.org.au/our-people/peter-taylor)
 
 
 
