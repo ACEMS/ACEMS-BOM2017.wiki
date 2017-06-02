@@ -1,17 +1,20 @@
-## Jessie Roberts 
+## Jessie Roberts
 #### [ACEMS Stakeholder Engagement Officer](https://acems.org.au/our-people/jessie-roberts) - Workshop Coordinator 
-Jessie is responsible for the coordination of the workshop, please feel free to get in contact if you have any questions or issues about the workshop.
+Jessie is responsible for the coordination of the workshop, please feel free to get in contact if you have any questions or issues.
 
 ## Boris Beranger
+**ACEMS**
 **Research Interests:** Extreme Value Theory & Symbolic Data Analysis    
-**[Bio](https://acems.org.au/our-people/boris-beranger)**
+[Bio](https://acems.org.au/our-people/boris-beranger)
 
 ## Lewis Mitchell 
-*Research Interests:* Computational social science, data assimilation, Human Dynamics, Social Networks    
-**[Bio](https://acems.org.au/our-people/lewis-mitchell)**
+**ACEMS**
+**Research Interests:** Computational social science, data assimilation, Human Dynamics, Social Networks    
+[Bio](https://acems.org.au/our-people/lewis-mitchell)
 
 ## Peter Taylor 
-**[Bio](https://acems.org.au/our-people/peter-taylor)**
+**Research Interests:** Complex Networks, Markov decision process, Matrix-analytic methods, Mechanism Design, Modelling of biological and environmental systems, Modelling of epidemics, Modelling of telecommunications systems, Optimisation and control, Parameter estimation, Queueing theory, Stochastic modelling.
+[Bio](https://acems.org.au/our-people/peter-taylor)**
 
 
 
