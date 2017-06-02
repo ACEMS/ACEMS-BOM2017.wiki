@@ -1,12 +1,10 @@
 ## Jessie Roberts
-#### ACEMS Workshop Coordinator 
-**ACEMS**   
+#### ACEMS Workshop Coordinator    
 Jessie is the [ACEMS Stakeholder Engagement Officer](https://acems.org.au/our-people/jessie-roberts)
 and is responsible for the coordination of the workshop in collaboration with Simon Grainger from BOM. Please feel free to get in contact if you have any questions or issues.
 
 ## Simon Grainger
-#### BOM Workshop Coordinator
-**BOM**    
+#### BOM Workshop Coordinator    
 **Research Interests:** 
 
 
