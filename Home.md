@@ -1,4 +1,4 @@
-Welcome to wiki for the ACEM + BOM 2017 Collaborative Workshop!
+Welcome to wiki for the ACEMS + BOM 2017 Collaborative Workshop!
 
 ## Workshop Aim
 To explore collaborative research opportunities between researchers from ACEMS and BOM. 
