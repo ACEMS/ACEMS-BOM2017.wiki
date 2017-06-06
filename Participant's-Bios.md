@@ -19,10 +19,7 @@ and is responsible for the coordination of the workshop in collaboration with Si
 [Bio](https://acems.org.au/our-people/lewis-mitchell)
 
 ## Guoqi Qian
-**Research Interests:** tropical cyclone modelling and seasonal forecasting, Applied Mathematical Modelling, TC seasonal forecasting by support vector regression (SVR), spatio-temporal 
-modelling of TC wind speed profile by 4D nonparametric splines, and TC genesis study by graphic modelling 
-and statistical variable selection, data homogenisation by the approach of multiple change-points
-analysis for multivariate time series of Antarctic temperature.   
+**Research Interests:** Tropical cyclone modelling and seasonal forecasting, TC seasonal forecasting by support vector regression (SVR), spatio-temporal modelling of TC wind speed profile by 4D nonparametric splines, TC genesis study by graphic modelling and statistical variable selection, data homogenisation by the approach of multiple change-points analysis for multivariate time series of Antarctic temperature.   
 
 ## Peter Taylor 
 **ACEMS**   
