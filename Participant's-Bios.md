@@ -5,7 +5,7 @@ and is responsible for the coordination of the workshop in collaboration with Si
 
 ## Simon Grainger
 #### BOM Workshop Coordinator    
-**Research Interests:**Spatial analysis, extreme values.
+**Research Interests:** Spatial analysis, extreme values.
 
 
 ## Boris Beranger
