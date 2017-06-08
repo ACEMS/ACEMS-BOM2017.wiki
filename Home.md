@@ -1,27 +1,23 @@
-Welcome to wiki for the ACEMS + BOM 2017 Collaborative Workshop!
+Welcome to wiki for the ACEMS + the Bureau of Meteorology 2017 Collaborative Workshop!
 
 ## Workshop Aim
-To explore collaborative research opportunities between researchers from ACEMS and BOM. 
-
-In order to make the best of the workshop time, presentations will be kept short and we aim maximise the time spent exploring the methodological challenges relevant to the research themes
- 
+To explore collaborative research opportunities between researchers from ACEMS and the Bureau of Meteorology. 
 
 ## Research Themes
-1. Extreme Value Analysis 
-2. Data Homogenisation
+1. Spatial Analysis of Extreme Values
+2. Blending of Observational Datasets
+3. Statistical Downscaling of Climate Model Data   
+[Further info here...](https://github.com/ACEMS/ACEMS-BOM2017/wiki/Research-Themes)
 
 ## What Next 
 
-> * Please see the workshop program [here](TBC)
-> * Register to attend the workshop [here](link coming)
-> * Contact the Stakeholder Engagement Officer, Jessie Roberts, if you have any questions - jessie.roberts@qut.edu.au. 
+> * User the menus to the right to explore the [participants bios](https://github.com/ACEMS/ACEMS-BOM2017/wiki/Participant's-Bios) and the [workshops programme](https://github.com/ACEMS/ACEMS-BOM2017/wiki/Workshop-Programme) (still TBC). 
+> * Register to attend the workshop [here](https://www.eventbrite.com/e/acems-bureau-of-meteorology-workshop-statistical-challenges-in-climatology-tickets-34868028211).
+> * Add questions or comments about the research themes or add additional research ideas through the [Issues](https://github.com/ACEMS/ACEMS-BOM2017/issues) page.  
 
-## Before You Arrive 
+## Further Information 
 
-> * Familiarise yourself with the bios of the other workshop participants and add your bio details. 
-> * Familiarise yourself with the research topics, and why they are relevant to BOM. Further information can be found [here](tbc) 
-> * Add any research ideas or questions to the [Issues](https://github.com/ACEMS/ACEM-BOM2017/issues) page. 
-> If you would like to join the slack channel please inform Jessie Roberts - jessie.roberts@qut.edu.au
+Please contact [Jessie Roberts](https://acems.org.au/our-people/jessie-roberts) from ACEMS or Simon Grainger from the Bureau for further information. 
 
 
 
