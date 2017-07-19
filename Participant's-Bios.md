@@ -1,8 +1,3 @@
-## Jessie Roberts
-#### ACEMS Workshop Coordinator    
-Jessie is the [ACEMS Stakeholder Engagement Officer](https://acems.org.au/our-people/jessie-roberts)
-and is responsible for the coordination of the workshop in collaboration with Simon Grainger from BOM. Please feel free to get in contact if you have any questions or issues.
-
 ## Simon Grainger
 #### BOM Workshop Coordinator 
 **BOM:** Senior Climatologist    
@@ -34,6 +29,28 @@ and is responsible for the coordination of the workshop in collaboration with Si
 ## Linden Ashcroft   
 **BOM:** Climatologist    
 **Research Interests:** Expertise in historical data rescue, homogenisation, quality control and citizen science. I completed my PhD on extending Australia's instrumental climate record at the University of Melbourne in early 2014, as part of the Eureka Prize-winning South Eastern Australian Recent Climate History (SEARCH) project. Before starting with the Bureau I was a Senior Researcher at the University Rovira i Virgili's Centre for Climate Change, managing the recovery and quality control of 8 million sub-daily weather observations across Europe.
+
+## Jessie Roberts
+#### ACEMS Workshop Coordinator    
+Jessie is the [ACEMS Stakeholder Engagement Officer](https://acems.org.au/our-people/jessie-roberts)
+and is responsible for the coordination of the workshop in collaboration with Simon Grainger from BOM. Please feel free to get in contact if you have any questions or issues.
+
+## Alex Evans   
+
+## Linden Ashcroft   
+
+## Sourav das   
+
+## Skie Tobin   
+
+## Kate Saunders   
+
+## Alec Stephenson   
+
+##  William Wang  
+
+## Simon McGree   
+
 
 
 
