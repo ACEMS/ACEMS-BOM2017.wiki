@@ -32,7 +32,7 @@
    
 ## Kate Saunders 
 **ACEMS**   
-**Research Interests:**   Climate science, Extreme value theory, Spatial statistics    
+**Research Interests:** Climate science, Extreme value theory, Spatial statistics    
 Kate Saunders is a PhD student at the University of Melbourne interested in using extreme value theory to statistically model Australian rainfall extremes. 
 [Bio](https://acems.org.au/our-people/kate-saunders)    
 
@@ -47,11 +47,11 @@ and is responsible for the coordination of the workshop in collaboration with Si
 
 ##  William Wang
 **Bureau of Meteorology**    
-**Research Interests:**Forecast verification       
+**Research Interests:** Forecast verification       
 
 ## Simon McGree
 **Bureau of Meteorology**      
-**Research Interests:**Climate extremes, ENSO impact on Pacific climate      
+**Research Interests:** Climate extremes, ENSO impact on Pacific climate      
 
 ## Alex Evans 
 **Bureau of Meteorology**       
