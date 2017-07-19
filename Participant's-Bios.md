@@ -4,8 +4,9 @@ Jessie is the [ACEMS Stakeholder Engagement Officer](https://acems.org.au/our-pe
 and is responsible for the coordination of the workshop in collaboration with Simon Grainger from BOM. Please feel free to get in contact if you have any questions or issues.
 
 ## Simon Grainger
-#### BOM Workshop Coordinator    
-**Research Interests:** Spatial analysis, extreme values.
+#### BOM Workshop Coordinator 
+**BOM:** Senior Climatologist    
+**Research Interests:** Previously, his work has examined Australian climate statistical variability in the current and projected climates, and the relationship between variability on the Australian and global scales. His current work is on better characterising the variability in the Australian historical climate record, with particular emphasis on understanding the sources of uncertainty in the ACORN-SAT temperature dataset. He is also interested in improving the quality of spatial analyses of Australian temperature and rainfall, utilising the latest advances in statistical methods.
 
 
 ## Boris Beranger
@@ -25,6 +26,14 @@ and is responsible for the coordination of the workshop in collaboration with Si
 **ACEMS**   
 **Research Interests:** Complex Networks, Markov decision process, Matrix-analytic methods, Mechanism Design, Modelling of biological and environmental systems, Modelling of epidemics, Modelling of telecommunications systems, Optimisation and control, Parameter estimation, Queueing theory, Stochastic modelling.   
 [Bio](https://acems.org.au/our-people/peter-taylor)
+
+##Blair Trewin 
+**BOM:** Senior Research Scientist 
+**Research Interests:** Currently the lead developer of the Bureau's long-term temperature dataset, the Australian Climate Observations Reference Network - Surface Air Temperature (ACORN-SAT) dataset, and has been closely involved in a number of other long-term datasets. He has been working in the field of long-term datasets and climate data homogenization since 1994. Blair is a member of the World Meteorological Organization's Task Team on Homogenization, and has previously been a member of the Expert Team on Climate Change Detection and Indices, as well as being the lead author of WMO's annual global climate statement in 2010, 2011 and 2016. He was President of the Australian Meteorological and Oceanographic Society in 2012-13.
+
+##Linden Ashcroft
+**BOM:** Climatologist 
+**Research Interests:** Expertise in historical data rescue, homogenisation, quality control and citizen science. I completed my PhD on extending Australia's instrumental climate record at the University of Melbourne in early 2014, as part of the Eureka Prize-winning South Eastern Australian Recent Climate History (SEARCH) project. Before starting with the Bureau I was a Senior Researcher at the University Rovira i Virgili's Centre for Climate Change, managing the recovery and quality control of 8 million sub-daily weather observations across Europe.
 
 
 
