@@ -10,10 +10,10 @@
 11:15 Questions & Open Discussion   
 11:30 Morning Tea   
 11:45 ACEMS Presentations 
-> Presentation 1: TBC   
-> Presentation 2: TBC   
-> Presentation 3: TBC    
-> Presentation 4: TBC   
+> Presentation 1: Kate Saunders - Topic TBC       
+> Presentation 2: Guoqi Qian - Topic TBC      
+> Presentation 3: TBC      
+> Presentation 4: TBC      
      
 12:45 Lunch   
 1:30 Group Discussions   
