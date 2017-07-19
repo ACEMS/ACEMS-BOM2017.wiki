@@ -6,3 +6,7 @@ The Bureau’s in situ observation network measures many meteorological variable
 
 ## Statistical downscaling of climate model data
 The Bureau is looking to generate products to inform on the impacts of, and resilience to, climate change on Australian society, economy and ecosystem. This requires predictions of meteorological variables at fine spatial scales, e.g. 1 x 1 km. However projections (predictions) of future climate are based on Computational Fluid Dynamics (CFD) models, with a typical spatial resolution of about 100 x 100 km. A challenge is how to statistically downscale from the large-scale basic state to small-scale variations. Of particular interest is treatment of the potential non-stationarity of the relationship between the large- and small-scale variables.
+
+## Automated data quality control
+
+The quality control (QC) of meteorological observations is a vital, but often overlooked step in the development of a long-term climate record. Current QC procedures might not be sufficient for extreme values that are likely to occur with climate change. Add to this the high spatial variability of variables such as minimum temperature, wind and rainfall and assessing whether an extreme observation is accurate or not becomes a large task. A challenge is to balance the usability and speed of a QC scheme with its accuracy, to ensure the lowest possible number of false positives and negatives. Also of interest is objective near-real time QC, for example in distinguishing real reports of small rainfall amounts from spurious zeroes.
