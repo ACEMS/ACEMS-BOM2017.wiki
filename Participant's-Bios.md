@@ -36,10 +36,11 @@ Jessie is the [ACEMS Stakeholder Engagement Officer](https://acems.org.au/our-pe
 and is responsible for the coordination of the workshop in collaboration with Simon Grainger from BOM. Please feel free to get in contact if you have any questions or issues.
 
 ## Alex Evans 
-**Bureau of Meteorology**  
+**Bureau of Meteorology**    
 
 ## Linden Ashcroft
-**Bureau of Meteorology**         
+**Bureau of Meteorology** 
+**Research Interests:** Data homogenisation and quality control           
 
 ## Skie Tobin 
 **Bureau of Meteorology**     
@@ -51,10 +52,12 @@ and is responsible for the coordination of the workshop in collaboration with Si
 **ACEMS**  
 
 ##  William Wang
-**Bureau of Meteorology**     
+**Bureau of Meteorology** 
+**Research Interests:**Forecast verification       
 
 ## Simon McGree
-**Bureau of Meteorology**      
+**Bureau of Meteorology**   
+**Research Interests:**Climate extremes, ENSO impact on Pacific climate      
 
 
 
