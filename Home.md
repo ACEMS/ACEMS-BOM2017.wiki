@@ -7,6 +7,7 @@ To explore collaborative research opportunities between researchers from ACEMS a
 1. Spatial Analysis of Extreme Values
 2. Blending of Observational Datasets
 3. Statistical Downscaling of Climate Model Data   
+4. Automated data quality control    
 [Further info here...](https://github.com/ACEMS/ACEMS-BOM2017/wiki/Research-Themes)
 
 ## What Next 
