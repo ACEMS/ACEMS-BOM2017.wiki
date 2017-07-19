@@ -7,7 +7,7 @@
 > Presentation 2: Automated Data Quality Control   
 > Presentation 3: TBC   
     
-11:15 Questions & Open Discussion
+11:15 Questions & Open Discussion   
 11:30 Morning Tea   
 11:45 ACEMS Presentations 
 > Presentation 1: TBC   
