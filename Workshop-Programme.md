@@ -16,6 +16,6 @@
 > Presentation 4: TBC   
      
 12:45 Lunch   
-1:30 Group Discussions
-3:30 Afternoon Tea, Wrap-up & Next Steps
-4.00 Drinks
+1:30 Group Discussions   
+3:30 Afternoon Tea, Wrap-up & Next Steps   
+4.00 Drinks   
