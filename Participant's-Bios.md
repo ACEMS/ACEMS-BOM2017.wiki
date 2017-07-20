@@ -36,6 +36,12 @@
 Kate Saunders is a PhD student at the University of Melbourne interested in using extreme value theory to statistically model Australian rainfall extremes. 
 [Bio](https://acems.org.au/our-people/kate-saunders)    
 
+## Scott Sisson
+**ACEMS**    
+**Research interests:** Applied statistics, Bayesian inference, Big Data, Computational statistics
+Computationally intractable models, Extreme vaule theory, Monte Carlo Methods, Symbolic data analysis.
+[Bio](https://acems.org.au/our-people/scott-sisson)   
+
 ## Jessie Roberts
 #### ACEMS Workshop Coordinator    
 Jessie is the [ACEMS Stakeholder Engagement Officer](https://acems.org.au/our-people/jessie-roberts)
