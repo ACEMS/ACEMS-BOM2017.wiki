@@ -18,4 +18,4 @@
 12:45 Lunch   
 1:30 Group Discussions   
 3:30 Afternoon Tea, Wrap-up & Next Steps   
-4.00 Drinks   
+4:00-6:00 Drinks @ [Bar Nacional](http://www.barnacional.com.au/), 727 Collins Street, Docklands    
