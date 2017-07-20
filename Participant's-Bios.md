@@ -1,7 +1,7 @@
 ## Simon Grainger
 #### BOM Workshop Coordinator 
 **Bureau of Meteorology:** Senior Climatologist    
-**Research Interests:** Previously, his work has examined Australian climate statistical variability in the current and projected climates, and the relationship between variability on the Australian and global scales. His current work is on better characterising the variability in the Australian historical climate record, with particular emphasis on understanding the sources of uncertainty in the ACORN-SAT temperature dataset. He is also interested in improving the quality of spatial analyses of Australian temperature and rainfall, utilising the latest advances in statistical methods.
+**Research Interests:** Previously, examined Australian climate statistical variability in the current and projected climates, and the relationship between variability on the Australian and global scales. Simon's current work is on better characterisation of the variability in the Australian historical climate record, with particular emphasis on understanding the sources of uncertainty in the ACORN-SAT temperature dataset. He is also interested in improving the quality of spatial analyses of Australian temperature and rainfall, utilising the latest advances in statistical methods.
 
 
 ## Boris Beranger
