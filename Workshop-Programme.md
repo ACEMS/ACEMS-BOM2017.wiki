@@ -12,7 +12,7 @@
 11:45 ACEMS Presentations 
 > Presentation 1: Kate Saunders - Topic TBC       
 > Presentation 2: Guoqi Qian - Topic TBC      
-> Presentation 3: TBC      
+> Presentation 3: Lewis Mitchell - Topic TBC      
 > Presentation 4: TBC      
      
 12:45 Lunch   
