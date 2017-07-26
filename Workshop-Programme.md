@@ -7,7 +7,7 @@
 > Presentation 2: Automated Data Quality Control - Blair Trewin  
 > Presentation 3: TBC   
     
-11:15 Questions & Open Discussion   
+11:15 Questions & Open Discussion      
 11:30 Morning Tea   
 11:45 ACEMS Presentations 
 > Presentation 1: Kate Saunders - Topic TBC       
@@ -15,7 +15,7 @@
 > Presentation 3: Lewis Mitchell - Topic TBC      
 > Presentation 4: TBC      
      
-12:45 Questions & Open Discussion 
+12:45 Questions & Open Discussion    
 1:00 Lunch   
 2:00 Group Discussions   
 3:30 Afternoon Tea, Wrap-up & Next Steps   
