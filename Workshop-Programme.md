@@ -15,7 +15,8 @@
 > Presentation 3: Lewis Mitchell - Topic TBC      
 > Presentation 4: TBC      
      
-12:45 Lunch   
-1:30 Group Discussions   
+12:45 Questions & Open Discussion 
+1:00 Lunch   
+2:00 Group Discussions   
 3:30 Afternoon Tea, Wrap-up & Next Steps   
 4:00-6:00 Drinks @ [Bar Nacional](http://www.barnacional.com.au/), 727 Collins Street, Docklands    
