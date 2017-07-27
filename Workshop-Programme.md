@@ -11,7 +11,7 @@
 11:30 Morning Tea   
 11:45 ACEMS Presentations 
 > Presentation 1: Kate Saunders - Topic TBC       
-> Presentation 2: Guoqi Qian - Topic TBC      
+> Presentation 2: Deep Statistical Learning for Cyclone Climatology and Antarctic Temperature Profiling (Guoqi Qian)         
 > Presentation 3: Lewis Mitchell - Topic TBC      
 > Presentation 4: TBC      
      
