@@ -3,9 +3,9 @@
 10:00 Welcome & Introduction    
 10.15 Icebreaker    
 10.30 Bureau Presentations 
-> Presentation 1: Blending of Observational Datasets   
-> Presentation 2: Automated Data Quality Control - Blair Trewin  
-> Presentation 3: TBC   
+> * Presentation 1: Blending of Observational Datasets   
+> * Presentation 2: Automated Data Quality Control - Blair Trewin  
+> * Presentation 3: TBC   
     
 11:15 Questions & Open Discussion      
 11:30 Morning Tea   
