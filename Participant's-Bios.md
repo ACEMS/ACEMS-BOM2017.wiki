@@ -66,10 +66,6 @@ and is responsible for the coordination of the workshop in collaboration with Si
 ## Skie Tobin 
 **Bureau of Meteorology**  
 
-## Peter Degorski    
-**Walter and Eliza Hall Institute**   
-Bioinformatics Research Assistance
-  
 
 
 
