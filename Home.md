@@ -1,14 +1,5 @@
-Welcome to wiki for the ACEMS + the Bureau of Meteorology 2017 Collaborative Workshop! The workshops was held on August 7t, 2017. 
+Welcome to wiki for the ACEMS + the Bureau of Meteorology 2017 Collaborative Workshop! 
 
-## Workshop Aim
-To explore collaborative research opportunities between researchers from ACEMS and the Bureau of Meteorology. 
-
-## Research Themes
-1. Spatial Analysis of Extreme Values
-2. Blending of Observational Datasets
-3. Statistical Downscaling of Climate Model Data   
-4. Automated data quality control    
-[Further info here...](https://github.com/ACEMS/ACEMS-BOM2017/wiki/Research-Themes)
 
 ## Summary of Outcomes
 The workshops was conducted on August 4th at the Bureau of Meteorology in Melbourne. It was a great success with a total of 17 participants with 8 from the Bureau and 9 from ACEMS. The morning was spent with presentations from both ACEMS and The Bureau (presentation can be seen [here]()) which set the seen for a lively discussions about potential projects in the afternoon.    
