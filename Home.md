@@ -6,7 +6,7 @@ The workshops was conducted on August 4th at the Bureau of Meteorology in Melbou
 
 Of the projects identified we worked to prioritise these based on ease of execution and participants interest. The first priority projects were: 
 * Satellite Remote Sensing Data   
-* Dealing with Normality    
+* Dealing with Non-Normality    
 * Using Data Assimilation for Quality Control of Climate Data    
 * Next Generation High Quality Rainfall Datasets   
 * Uncertainty Quantification, Visualisation and Communication     
