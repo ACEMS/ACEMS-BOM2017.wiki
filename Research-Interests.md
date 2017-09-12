@@ -10,7 +10,7 @@ The following four research areas are of general interest to the Bureau currentl
 3. Statistical Downscaling of Climate Model Data   
 4. Automated data quality control    
    
-## Extreme Value Analysis   
+## Spatial Analysis of Extreme Value 
 The monitoring and prediction of extreme values is important to the Bureau. It informs many of our products to key customers, e.g. in emergency management or energy market regulation. The Bureau’s monitoring network consists of in situ observations. However, spatial predictions, or analyses, generally provide more useable information to customers. A challenge in spatial analysis of extreme values is how to make use of spatial dependence in the parameter fitting of extreme value distributions. Of particular interest is the estimation of spatial exceedance thresholds for rainfall and temperature. There is also interest in understanding the changes in extremes over time.
 
 ## Blending of observational datasets   
