@@ -4,7 +4,7 @@
 10.15 Icebreaker    
 10.30 Bureau Presentations 
 > * Presentation 1: Blending of Observational Datasets   
-> * Presentation 2: Automated Data Quality Control - Blair Trewin  
+> * Presentation 2: [Automated Data Quality Control](https://github.com/ACEMS/ACEMS-BOM2017/blob/master/2017%20stats%20workshop%20-%20QC.pptx) - Blair Trewin  
 > * Presentation 3: Blended Observations Datasets - Simon Grainger   
     
 11:15 Questions & Open Discussion      
