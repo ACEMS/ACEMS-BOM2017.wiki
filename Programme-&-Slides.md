@@ -10,7 +10,7 @@
 11:15 Questions & Open Discussion      
 11:30 Morning Tea   
 11:45 ACEMS Presentations 
-> * Presentation 1: Kate Saunders - Topic TBC       
+> * Presentation 1: Kate Saunders - [Spatial distribution of Rainfall Extremes and the influence of the El Niño Souther Oscillation](https://github.com/ACEMS/ACEMS-BOM2017/blob/master/Saunder.Spatial%20distribution%20of%20Rainfall%20Extremes%20and%20the%20influence%20of%20the%20El%20Nin%CC%83o%20Souther%20Oscillation.R.html).       
 > * Presentation 2: Deep Statistical Learning for Cyclone Climatology and Antarctic Temperature Profiling (Guoqi Qian)         
 > * Presentation 3: Lewis Mitchell - [Accounting for model error due to unresolved scales within ensemble Kalman filtering](https://github.com/ACEMS/ACEMS-BOM2017/blob/master/Mitchell_modelErrorTalk2017.pdf)- [Paper](https://github.com/ACEMS/ACEMS-BOM2017/blob/master/Mitchell_QJRMS_2015.pdf)         
 > * Presentation 4: Using SDA for spatial extremes (Boris Beranger)     
