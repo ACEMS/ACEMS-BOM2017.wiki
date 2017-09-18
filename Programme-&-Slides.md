@@ -12,7 +12,7 @@
 11:45 ACEMS Presentations 
 > * Presentation 1: Kate Saunders - Topic TBC       
 > * Presentation 2: Deep Statistical Learning for Cyclone Climatology and Antarctic Temperature Profiling (Guoqi Qian)         
-> * Presentation 3: Lewis Mitchell - Topic TBC      
+> * Presentation 3: Lewis Mitchell - [Accounting for model error due to unresolved scales within ensemble Kalman filtering](https://github.com/ACEMS/ACEMS-BOM2017/blob/master/Mitchell_modelErrorTalk2017.pdf)- [Paper](https://github.com/ACEMS/ACEMS-BOM2017/blob/master/Mitchell_QJRMS_2015.pdf)         
 > * Presentation 4: Using SDA for spatial extremes (Boris Beranger)     
      
 12:45 Questions & Open Discussion    
