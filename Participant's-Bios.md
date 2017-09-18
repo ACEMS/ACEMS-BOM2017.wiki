@@ -16,8 +16,10 @@ Previously, Simon has examined Australian climate statistical variability in the
 [Bio](https://acems.org.au/our-people/lewis-mitchell)
 
 ## Guoqi Qian
-**Research Interests:** Tropical cyclone modelling and seasonal forecasting, TC seasonal forecasting by support vector regression (SVR), spatio-temporal modelling of TC wind speed profile by 4D nonparametric splines, TC genesis study by graphic modelling and statistical variable selection, data homogenisation by the approach of multiple change-points analysis for multivariate time series of Antarctic temperature.   
-
+**Research Interests:** Tropical cyclone modelling and seasonal forecasting, TC seasonal forecasting by support vector regression (SVR), spatio-temporal modelling of TC wind speed profile by 4D nonparametric splines, TC genesis study by graphic modelling and statistical variable selection, data homogenisation by the approach of multiple change-points analysis for multivariate time series of Antarctic temperature.      
+   
+Professor Yuriy Kuleshov is affiliated with the Australian Bureau of Meteorology and four Universities (RMIT, Swinburne, UoM and UTS) where he supervises PhD students on climate research studies. Yuriy's research interests are in climatology of severe weather phenomena (tropical cyclones, thunderstorms and lightning) and satellite remote sensing for climate studies. Yuriy is an expert of three expert teams of the World Meteorological Organization: Use of Remote Sensing Data for Climate Monitoring; Evaluation of Climate Extremes; and Tropical Cyclone Panel. For lifetime achievements in his research he was elected as an Academician (Foreign Member) of the Academy of Engineering Sciences, Russian Federation.     
+   
 ## Peter Taylor 
 **ACEMS**   
 **Research Interests:** Complex Networks, Markov decision process, Matrix-analytic methods, Mechanism Design, Modelling of biological and environmental systems, Modelling of epidemics, Modelling of telecommunications systems, Optimisation and control, Parameter estimation, Queueing theory, Stochastic modelling.   
